@@ -1,0 +1,56 @@
+export const skills = [
+  "Development Economics",
+  "Mikro Economics",
+  "Makro Economics",
+  "Public Policy Analysis",
+  "Econometrics",
+  "Stata 18",
+  "SQL",
+  "Python",
+  "Data Analysis",
+  "Machine Learning",
+  "Cloud Computing",
+  "Google Cloud Platform",
+  "Academic Writing",
+  "Leadership",
+  "Project Management",
+];
+
+export const certificates = [
+  {
+    slug: "bangkit-academy-cloud",
+    title: "Bangkit Academy 2024 Cloud Computing",
+    issuer: "Google, GoTo, Traveloka",
+    date: "Dec 2024",
+    image: "https://placehold.co/600x400/4285F4/FFF?text=Bangkit+Certificate",
+    desc: "Completed a rigorous cloud computing curriculum covering Google Cloud Platform, infrastructure as code, and deployment strategies. Collaborated on a capstone project 'DeRMA' using Cloud Run and various GCP services.",
+    skills: [
+      "Google Cloud Platform",
+      "Kubernetes",
+      "Docker",
+      "CI/CD",
+      "Cloud Run",
+    ],
+    link: "#", // Actual credential link can be added here
+  },
+  {
+    slug: "google-cloud-fundamentals",
+    title: "Google Cloud Fundamentals: Core Infrastructure",
+    issuer: "Google Cloud",
+    date: "Oct 2024",
+    image: "https://placehold.co/600x400/34A853/FFF?text=Google+Cloud+Cert",
+    desc: "Foundational certification demonstrating understanding of Google Cloud's core infrastructure, including Compute Engine, App Engine, Cloud Storage, and network administration.",
+    skills: ["Compute Engine", "Cloud Storage", "Identity & Access Management"],
+    link: "#",
+  },
+  {
+    slug: "dicoding-data-analysis",
+    title: "Data Analysis with Python",
+    issuer: "Dicoding Indonesia",
+    date: "Nov 2024",
+    image: "https://placehold.co/600x400/FBBC04/FFF?text=Python+Cert",
+    desc: "Comprehensive course on data analysis methodologies using Python. Covered data wrangling, exploratory data analysis (EDA), and data visualization using libraries like Pandas, NumPy, and Matplotlib.",
+    skills: ["Python", "Pandas", "NumPy", "Matplotlib", "Data Visualization"],
+    link: "#",
+  },
+];

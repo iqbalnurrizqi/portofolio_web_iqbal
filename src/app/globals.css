@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  /* Premium Academic Theme */
+  --background: #f8fafc; /* Slate-50: Clean off-white */
+  --foreground: #0f172a; /* Slate-900: Deep dark blue-grey */
+
+  --primary: #1e3a8a; /* Blue-900: Academic Navy Blue */
+  --primary-foreground: #ffffff;
+
+  --secondary: #d97706; /* Amber-600: Gold/Bronze accent for prestige */
+  --secondary-foreground: #ffffff;
+
+  --muted: #f1f5f9; /* Slate-100 */
+  --muted-foreground: #64748b; /* Slate-500 */
+
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+
+  --border: #e2e8f0; /* Slate-200 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  
+  --font-sans: var(--font-geist-sans); 
+  --font-mono: var(--font-geist-mono);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-900 to-amber-600;
+  }
+}
